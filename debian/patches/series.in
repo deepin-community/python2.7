@@ -87,3 +87,4 @@ sphinx4.diff
 skip-tls1.2-tests.diff
 issue46811.diff
 CVE-2021-4189.patch
+CVE-2026-4519.patch
